@@ -1,0 +1,198 @@
+@import url("https://fonts.googleapis.com/css2?family=Pacifico&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  background-image: url("images/ChatGPT Image Nov 23, 2025, 06_08_24 PM.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.dart {
+  background-image: url("images/ChatGPT Image Nov 25, 2025, 12_36_24 PM.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  max-width: 1215px;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.head__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 40px;
+  padding-bottom: 150px;
+}
+
+.head__inner__btn {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.sun {
+  padding: 8px;
+  border: 1px solid;
+  border-radius: 100%;
+  background-color: transparent;
+  color: white;
+}
+
+.mon {
+  display: none;
+  padding: 8px;
+  border: 1px solid;
+  border-radius: 100%;
+  background-color: transparent;
+  color: white;
+}
+
+.dart .sun{
+  display: none;
+}
+
+.dart .mon {
+  display: block;
+  color: rgb(101, 101, 101);
+}
+
+.head__inner__logo__title {
+  font-weight: 700;
+  font-size: 32px;
+  line-height: 42px;
+  color: white;
+}
+
+.dart .head__inner__logo__title {
+  color: rgb(101, 101, 101);
+}
+
+.head__inner__list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 67px;
+}
+
+.head__inner__list__iteam > a {
+  font-weight: 500;
+  font-size: 18px;
+  line-height: 16px;
+  text-decoration: none;
+  color: white;
+}
+
+.dart .head__inner__list__iteam > a {
+  color: rgb(101, 101, 101);
+}
+
+.btn {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  width: 96px;
+  height: 38px;
+  border: 1px solid;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  color: white;
+}
+
+.dart .btn {
+  color: rgb(101, 101, 101);
+}
+
+.logo__inner {
+  width: 190px;
+  width: 350px;
+  height: 310px;
+  margin: auto;
+  border: 1px solid;
+  border-radius: 8px;
+  padding-top: 35px;
+  padding-bottom: 50px;
+  padding-left: 50px;
+  padding-right: 35px;
+  background: rgba(255, 255, 255, 0.586);
+  display: none;
+}
+
+.dart .logo__inner {
+  background-color: rgba(0, 0, 0, 0.299);
+}
+
+.delete {
+  position: relative;
+  width: 27px;
+  height: 20px;
+  bottom: 43px;
+  left: 358px;
+  border: 0px;
+  cursor: pointer;
+  border-bottom-left-radius: 15px;
+  border-top-right-radius: 8px;
+  background-color: black;
+  color: white;
+}
+
+.logo__inner__title {
+  font-weight: 700;
+  font-size: 27px;
+  line-height: 26px;
+  color: white;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.email {
+  width: 323px;
+  height: 40px;
+  outline: none;
+  border: 0;
+  border-bottom: 2px solid black;
+  padding-left: 20px;
+  background-color: transparent;
+  color: black;
+}
+
+.password {
+  width: 323px;
+  height: 40px;
+  outline: none black;
+  border: 0;
+  border-bottom: 2px solid black;
+  padding-left: 20px;
+  background-color: transparent;
+  color: black;
+}
+
+.btnlogo {
+  font-family: "Pacifico", cursive;
+  font-weight: 400;
+  font-style: normal;
+  margin: auto;
+  width: 223px;
+  height: 38px;
+  border: 1px solid;
+  border-radius: 20px;
+  cursor: pointer;
+  background-color: transparent;
+  color: white;
+}
